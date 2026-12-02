@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#12355b"/>
+  <g fill="#f9c66b" opacity="0.6">
+    <circle cx="60" cy="50" r="3"/><circle cx="340" cy="70" r="4"/><circle cx="90" cy="220" r="3"/>
+    <circle cx="320" cy="230" r="3"/><circle cx="40" cy="140" r="2"/><circle cx="365" cy="150" r="2"/>
+  </g>
+  <path d="M150 50 H250 V110 A50 50 0 0 1 150 110 Z" fill="#e6b544"/>
+  <path d="M150 65 H120 A30 30 0 0 0 158 125" fill="none" stroke="#e6b544" stroke-width="10"/>
+  <path d="M250 65 H280 A30 30 0 0 1 242 125" fill="none" stroke="#e6b544" stroke-width="10"/>
+  <rect x="190" y="158" width="20" height="40" fill="#c99a2e"/>
+  <rect x="160" y="198" width="80" height="18" rx="3" fill="#e6b544"/>
+  <rect x="145" y="216" width="110" height="30" rx="4" fill="#f2711c"/>
+  <text x="200" y="236" font-family="Arial" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">STREET CUP 2027</text>
+  <circle cx="200" cy="95" r="18" fill="#ffffff" stroke="#c99a2e" stroke-width="3"/>
+  <polygon points="200,85 209,92 206,103 194,103 191,92" fill="#12355b"/>
+</svg>
